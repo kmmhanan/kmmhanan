@@ -156,7 +156,7 @@ The actively maintained successor to the deprecated `tflite_flutter` package. Br
 
   <td colspan="2" align="left" valign="middle">
 
-**[open-flows](https://github.com/kmm-zone/open-flows)** — _GitHub Actions Workflows_
+**[open-flows](https://github.com/kmmhanan/open-flows)** — _GitHub Actions Workflows_
 
 Reusable publishing workflows and composite actions for 17 ecosystems — npm, PyPI, pub.dev, Maven Central, NuGet, crates.io and more — with identical inputs and outputs everywhere. Tag-verified releases, dry runs, and safe re-runs in a few lines of YAML. `uses: kmm-zone/open-flows/.github/workflows/publish-npm.yml@v1`
 
@@ -172,7 +172,7 @@ Reusable publishing workflows and composite actions for 17 ecosystems — npm, P
 
   <td colspan="2" align="left" valign="middle">
 
-**[zcode](https://github.com/kmm-zone/zcode)** — _Universal Circular Code_
+**[zcode](https://github.com/kmmhanan/zcode)** — _Universal Circular Code_
 
 A universal, encrypted circular code built for every platform. Each zCode holds up to 3,400 bytes, can be PIN-protected and set to expire, scans from the side, rotated, mirrored or off-centre, and can be styled with colors, gradients, rounded modules and a center logo. <a href="https://kmm.zone/zcode" target="_blank">**kmm.zone/zcode**</a>
 
