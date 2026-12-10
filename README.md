@@ -93,7 +93,7 @@ motto: "No satisfaction, no work."
 
 <tr>
   <td align="center" valign="middle">
-    <img alt="Custom Color Comment icon" width="240" height="135" src="./projects/custom-color-comment.svg"/>
+    <img alt="Custom Color Comment icon" width="240" height="135" src="./projects/cc-comment.svg"/>
   </td>
   
   <td colspan="2" align="left" valign="middle">
