@@ -9,6 +9,7 @@
         "moviepy",
         "Platane",
         "tflite",
-        "wpms"
+        "wpms",
+        "zcode"
     ]
 }
