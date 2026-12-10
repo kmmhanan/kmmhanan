@@ -100,7 +100,7 @@ motto: "No satisfaction, no work."
 
 **[custom-color-comment](https://github.com/kmmhanan/custom-color-comment)** — _VS Code Extension_
 
-Colors comments based on a tag right after the comment marker (`//! red`, `//? cyan`, `// TODO: orange`), inspired by Colorful Comments but fully customizable via `settings.json` and works across virtually any language. <a href="https://marketplace.visualstudio.com/items?itemName=kmmhanan.custom-color-comment" target="_blank">**VS Code Marketplace**</a>
+Colors comments based on a tag right after the comment marker (`//! red`, `//? cyan`, `// TODO: orange`), and turns your tagged comments into a TODO list you can browse right inside the editor. Inspired by Colorful Comments but fully customizable via `settings.json`, and works across virtually any language. <a href="https://marketplace.visualstudio.com/items?itemName=kmmhanan.custom-color-comment" target="_blank">**VS Code Marketplace**</a>
 
   </td>
 </tr>
